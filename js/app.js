@@ -291,8 +291,8 @@ V.p = pid => {
   </dl>
 
   ${fired.length ? `<section class="redlines"><h2 class="h3">${t("rc.redlines")}</h2>${fired.map(r => `
-    <div class="rl"><b>${esc(t("rl." + r.id))}</b><p class="rl-x">${esc(t("rlx." + r.id))}</p>
-      <details><summary><span class="see">${t("rc.seeWhy")}</span></summary>${quoteBlock(r, lang)}</details></div>`).join("")}</section>` : ""}
+    <div class="rl"><span class="rl-k">${t("rc.rlOne")}</span><b>${esc(t("rl." + r.id))}</b><p class="rl-x">${esc(t("rlx." + r.id))}</p>
+      <details class="qtoggle"><summary>${t("rc.seeWhy")}</summary>${quoteBlock(r, lang)}</details></div>`).join("")}</section>` : ""}
 
   <h2 class="h3">${t("rc.score")}</h2>
   <p class="small">${t("rc.points", { raw: num(p.raw), weighted: num(Math.round(p.weighted * 10) / 10), pg: p.points_grade })}${p.weight > 1 ? " " + t("rc.weighted", { w: num(p.weight) }) : ""}</p>

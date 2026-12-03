@@ -50,7 +50,7 @@ const en = {
     long: { 0: "“As long as necessary”, i.e. as long as they like", 1: "A real period, or a clear trigger" },
     ai: { no: "No, not without your yes", silent: "They don't say", toggle: "Yes, on by default. You can switch it off in settings", hard: "Yes, on by default. Saying no takes an email or a form, or costs you features", noway: "Yes, and there's no way to say no" },
     no: { 0: "No: take it or leave it", 1: "Only partly, or if you pay", 2: "Yes, it works without the extras" },
-    redlines: "Red lines: what the policy allows",
+    redlines: "Red lines: what the policy allows", rlOne: "Red line",
     score: "The score, block by block",
     points: v => `${v.raw} of 45 points (weighted: ${v.weighted}), which on points alone is a ${v.pg}.`,
     weighted: v => `Choice and AI count ×${v.w} here because the app touches sensitive data.`,
