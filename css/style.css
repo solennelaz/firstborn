@@ -404,3 +404,5 @@ a.appchip:hover { box-shadow: inset 0 0 0 1.5px var(--accent); }
 .redlines .rl b { margin-top: 6px; font: 700 16px/1.35 var(--f-body); }
 .redlines .rl .rl-x { font-size: 14.5px; line-height: 1.5; color: var(--muted); }
 .redlines .rl summary { display: inline-block; }
+
+.qtoggle .q-tag { margin: 12px 0 0; font: 600 11.5px/1.3 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }

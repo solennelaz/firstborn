@@ -167,7 +167,7 @@ function quoteBlock(c, lang) {
   if (!c.ok) return `<p class="q-none">${t("rc.unverified")}</p>`;
   // footnote marks copied from the policy ("[57]") mean nothing here: hide them (display only)
   const fn = x => String(x || "").replace(/\s?\[\d{1,3}\]/g, "");
-  const cx = c.cx && { lead: fn(c.cx.lead), pre: fn(c.cx.pre), post: fn(c.cx.post) };
+  const cx = c.cx && { lead: fn(c.cx.lead), pre: fn(c.cx.pre).replace(/^\s*[•▪◦·–-]\s*/, ""), post: fn(c.cx.post) };
   c = { ...c, q: fn(c.q) };
   if (!cx) return `<blockquote lang="${esc(lang || "en")}">“${esc(c.q)}”</blockquote>`;
   // the whole sentence from the policy, with the part the grade rests on highlighted
@@ -279,12 +279,26 @@ V.p = pid => {
   <dl class="lines">${lines.map(l => {
     const tags = receiptTags(p, l.id);
     const qs = l.crit.map(c => sc(p, c)).filter((v, i, all) => v && v.q && v.q !== "silent" && v.ok && all.findIndex(w => w && w.q === v.q) === i);
+    // "You give": each sensitive-data tag rests on its own sentence; show it too, labelled with the tag(s)
+    const tagQs = [];
+    if (l.id === "give") {
+      const det = p.detection || {};
+      for (const f of DATA_FLAGS) {
+        const d = det[f];
+        if (d?.a !== "yes" || !d.q || (f === "F8" && !(p.red_lines_applied || []).includes("F-RL7"))) continue;
+        const same = tagQs.find(x => x.q.slice(0, 80) === d.q.slice(0, 80)) || (qs.some(v => v.q === d.q) ? { skip: true } : null);
+        if (same?.skip) continue;
+        if (same) same.labels.push(t("rc.tag." + f));
+        else tagQs.push({ q: d.q, cx: d.cx, ok: true, labels: [t("rc.tag." + f)] });
+      }
+    }
+    const nq = qs.length + tagQs.length;
     return `
     <div class="line tone-${l.tone}">
       <dt>${t("rc.l." + l.id)}</dt>
       <dd>${p.plain?.[l.id] ? `<p class="plainline">${esc(p.plain[l.id][S.lang] || p.plain[l.id].en)}</p><p class="verdict small"><span>${l.text}</span></p>` : `<p class="verdict"><span>${l.text}</span></p>`}
         ${tags.length ? `<p class="tagnote">${t("rc.tagnote." + l.id)}</p><div class="tags">${tags.map(x => `<span class="${x.soft ? "soft" : ""}">${esc(x.label)}</span>`).join("")}</div>` : ""}
-        ${qs.length ? `<details class="qtoggle"><summary>${qs.length > 1 ? t("rc.seeN", { n: qs.length }) : t("rc.seeWhy")}</summary>${qs.map(v => quoteBlock(v, lang)).join("")}</details>` : `<p class="q-none">${t("rc.silent")}</p>`}
+        ${nq ? `<details class="qtoggle"><summary>${nq > 1 ? t("rc.seeN", { n: nq }) : t("rc.seeWhy")}</summary>${qs.map(v => quoteBlock(v, lang)).join("")}${tagQs.map(v => `<p class="q-tag">${v.labels.map(esc).join(" · ")}</p>${quoteBlock(v, lang)}`).join("")}</details>` : `<p class="q-none">${t("rc.silent")}</p>`}
       </dd>
     </div>`;
   }).join("")}
