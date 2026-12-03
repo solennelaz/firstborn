@@ -1,0 +1,785 @@
+{
+ "amazon": {
+  "give": {
+   "en": "Your Alexa voice recordings, where you are, plus name, address, payment and more",
+   "fr": "Tes enregistrements vocaux Alexa, ta position, ton nom, ton adresse, ton paiement, etc.",
+   "de": "Deine Alexa-Sprachaufnahmen, dein Standort, Name, Adresse, Zahlungsdaten und mehr"
+  },
+  "to": {
+   "en": "Unnamed 'service providers', plus third parties you tell them to share with",
+   "fr": "Des « prestataires » jamais nommés, plus les tiers que tu désignes toi-même",
+   "de": "Ungenannte „Dienstleister“ und Dritte, an die du sie weitergeben lässt"
+  },
+  "long": {
+   "en": "As long as your account is open; some records 10 years after you close it",
+   "fr": "Tant que ton compte existe ; certaines données 10 ans après sa fermeture",
+   "de": "Solange dein Konto besteht; manches noch 10 Jahre nach der Löschung"
+  },
+  "ai": {
+   "en": "Used to build their generative AI, with no way to say no",
+   "fr": "Sert à développer leur IA générative, sans moyen de refuser",
+   "de": "Fließt in ihre generative KI, ohne Möglichkeit zu widersprechen"
+  },
+  "no": {
+   "en": "You can refuse tailored ads. Feeding their generative AI isn't optional",
+   "fr": "Tu peux refuser la pub ciblée. Nourrir leur IA générative, non",
+   "de": "Personalisierte Werbung kannst du ablehnen, die Nutzung für ihre KI nicht"
+  }
+ },
+ "clue": {
+  "give": {
+   "en": "Your cycle and health, your sex life, what they infer, plus birth date and email",
+   "fr": "Ton cycle, ta santé, ta vie sexuelle, leurs déductions, ta date de naissance, ton e-mail",
+   "de": "Zyklus, Gesundheit, Sexleben, ihre Rückschlüsse daraus, dazu Geburtsdatum und E-Mail"
+  },
+  "to": {
+   "en": "Braze, Zendesk and other named tools; research partners getting health data go unnamed",
+   "fr": "Braze, Zendesk et d'autres outils nommés ; les partenaires de recherche, eux, restent anonymes",
+   "de": "Braze, Zendesk und weitere genannte Tools; Forschungspartner mit Gesundheitsdaten bleiben ungenannt"
+  },
+  "long": {
+   "en": "Until it's 'no longer required'. No period given",
+   "fr": "Jusqu'à ce qu'elles ne soient « plus nécessaires ». Aucune durée",
+   "de": "Bis sie „nicht mehr erforderlich“ sind. Keine Frist genannt"
+  },
+  "ai": {
+   "en": "Only if you switch on the AI features; your health data needs your yes",
+   "fr": "Seulement si tu actives les fonctions IA ; tes données de santé exigent ton accord",
+   "de": "Nur wenn du die KI-Funktionen einschaltest; für Gesundheitsdaten braucht es deine Einwilligung"
+  },
+  "no": {
+   "en": "The extras sit behind separate toggles you can leave off",
+   "fr": "Les options en plus ont chacune leur interrupteur, à laisser éteint si tu veux",
+   "de": "Die Extras haben eigene Schalter, die du einfach auslassen kannst"
+  }
+ },
+ "google": {
+  "give": {
+   "en": "Heart rate and sleep if you use Fitbit, where you are, your activity, and more",
+   "fr": "Ton rythme cardiaque et ton sommeil via Fitbit, ta position, ton activité, etc.",
+   "de": "Puls und Schlaf, wenn du Fitbit nutzt, dein Standort, deine Aktivität und mehr"
+  },
+  "to": {
+   "en": "Lumen and Google's EU companies by name; ad partners and others only as categories",
+   "fr": "Lumen et les sociétés européennes de Google ; pour les partenaires pub, juste des catégories",
+   "de": "Lumen und Googles EU-Gesellschaften namentlich; Werbepartner und andere nur als Kategorien"
+  },
+  "long": {
+   "en": "Until you delete it, or until you delete your Google Account",
+   "fr": "Jusqu'à ce que tu les effaces, ou que tu supprimes ton compte Google",
+   "de": "Bis du sie löschst oder dein Google-Konto löschst"
+  },
+  "ai": {
+   "en": "Your Gemini chats train their AI, with no stated way to say no",
+   "fr": "Tes échanges avec Gemini entraînent leur IA, sans moyen de refuser",
+   "de": "Deine Gemini-Chats trainieren ihre KI, ohne genannte Möglichkeit zu widersprechen"
+  },
+  "no": {
+   "en": "Personalised ads need your yes. AI training on your activity doesn't",
+   "fr": "La pub personnalisée demande ton accord. L'entraînement de l'IA sur ton activité, non",
+   "de": "Personalisierte Werbung braucht dein Ja. KI-Training mit deiner Aktivität nicht"
+  }
+ },
+ "huawei": {
+  "give": {
+   "en": "Your health data and location, though the list only gives 'some examples'",
+   "fr": "Tes données de santé et ta position, mais la liste ne donne que « quelques exemples »",
+   "de": "Gesundheitsdaten und Standort, doch die Liste nennt nur „einige Beispiele“"
+  },
+  "to": {
+   "en": "Unnamed 'third-party partners', delivery firms and payment agencies",
+   "fr": "Des « partenaires tiers » jamais nommés, des livreurs et des services de paiement",
+   "de": "Ungenannte „Drittpartner“, Lieferdienste und Zahlungsdienstleister"
+  },
+  "long": {
+   "en": "As long as they say it's necessary, or longer if the law allows",
+   "fr": "Tant qu'ils l'estiment nécessaire, voire plus si la loi le permet",
+   "de": "Solange sie es für nötig halten, oder länger, wenn das Gesetz es erlaubt"
+  },
+  "ai": {
+   "en": "Doesn't say if your data trains AI; only mentions public internet data",
+   "fr": "Ne dit pas si tes données entraînent l'IA ; parle seulement de données publiques du web",
+   "de": "Sagt nicht, ob deine Daten KI trainieren; nur öffentliche Internetdaten werden erwähnt"
+  },
+  "no": {
+   "en": "Never says if you can refuse the extras and keep using the app",
+   "fr": "Ne dit jamais si tu peux refuser le superflu et garder l'appli",
+   "de": "Sagt nie, ob du die Extras ablehnen und die App trotzdem nutzen kannst"
+  }
+ },
+ "mistral": {
+  "give": {
+   "en": "What you type and get back, plus your name, account and usage data",
+   "fr": "Ce que tu écris et ce qu'on te répond, ton nom, ton compte, ton usage",
+   "de": "Was du eingibst und zurückbekommst, dazu Name, Konto- und Nutzungsdaten"
+  },
+  "to": {
+   "en": "Unnamed providers and banks; a list sits on their Trust Center page",
+   "fr": "Des prestataires et des banques non nommés ; une liste à part sur leur Trust Center",
+   "de": "Ungenannte Dienstleister und Banken; eine Liste steht separat im Trust Center"
+  },
+  "long": {
+   "en": "Your chats: until you delete them or your account",
+   "fr": "Tes conversations : jusqu'à ce que tu les supprimes, ou ton compte",
+   "de": "Deine Chats: bis du sie oder dein Konto löschst"
+  },
+  "ai": {
+   "en": "Your chats train their models unless you switch it off in your account",
+   "fr": "Tes conversations entraînent leurs modèles, sauf si tu le désactives dans ton compte",
+   "de": "Deine Chats trainieren ihre Modelle, außer du schaltest es im Konto ab"
+  },
+  "no": {
+   "en": "You can object to training; nothing says the app stays the same after",
+   "fr": "Tu peux t'opposer à l'entraînement ; rien ne dit que l'appli reste la même",
+   "de": "Du kannst dem Training widersprechen; ob die App gleich bleibt, steht nirgends"
+  }
+ },
+ "oura": {
+  "give": {
+   "en": "Your heart rate, temperature, breathing, movement, where you are, and what they infer",
+   "fr": "Ton rythme cardiaque, ta température, ta respiration, tes mouvements, ta position, leurs déductions",
+   "de": "Puls, Temperatur, Atmung, Bewegung, dein Standort und ihre Rückschlüsse daraus"
+  },
+  "to": {
+   "en": "Unnamed 'service providers', described only by what they do",
+   "fr": "Des « prestataires » jamais nommés, décrits seulement par leur rôle",
+   "de": "Ungenannte „Dienstleister“, nur nach ihrer Aufgabe beschrieben"
+  },
+  "long": {
+   "en": "Your sleep and activity data: as long as your account is active",
+   "fr": "Tes données de sommeil et d'activité : tant que ton compte est actif",
+   "de": "Schlaf- und Aktivitätsdaten: solange dein Konto aktiv ist"
+  },
+  "ai": {
+   "en": "Your health data may build their AI features, with no opt-out offered",
+   "fr": "Tes données de santé peuvent servir à leurs fonctions IA, sans option pour refuser",
+   "de": "Deine Gesundheitsdaten können in ihre KI-Funktionen fließen, ohne Opt-out"
+  },
+  "no": {
+   "en": "Withdraw your consent and you may not get the full service",
+   "fr": "Retire ton consentement et tu risques de ne plus profiter de tout le service",
+   "de": "Widerrufst du deine Einwilligung, kann der Dienst eingeschränkt sein"
+  }
+ },
+ "proton": {
+  "give": {
+   "en": "Your IP, phone, other email, payment name, last 4 card digits, plus tech data",
+   "fr": "Ton IP, ton téléphone, un autre e-mail, nom et 4 derniers chiffres de carte, données techniques",
+   "de": "IP, Telefon, weitere E-Mail, Zahlungsname, letzte 4 Kartenziffern, dazu technische Daten"
+  },
+  "to": {
+   "en": "Zendesk and other named processors; analytics and crash tools go unnamed",
+   "fr": "Zendesk et d'autres sous-traitants nommés ; les outils d'analyse et de crash, non",
+   "de": "Zendesk und weitere genannte Auftragsverarbeiter; Analyse- und Absturz-Tools ungenannt"
+  },
+  "long": {
+   "en": "No set period: as long as they need against spam, or Swiss law requires",
+   "fr": "Pas de durée fixe : selon leurs besoins anti-spam et le droit suisse",
+   "de": "Keine feste Frist: so lange, wie sie es gegen Spam oder nach Schweizer Recht brauchen"
+  },
+  "ai": {
+   "en": "Scribe, their writing assistant, doesn't train on your data",
+   "fr": "Scribe, leur assistant d'écriture, ne s'entraîne pas sur tes données",
+   "de": "Scribe, ihr Schreibassistent, trainiert nicht mit deinen Daten"
+  },
+  "no": {
+   "en": "No ads, but signing up means agreeing to promo emails",
+   "fr": "Pas de pub, mais s'inscrire vaut accord pour recevoir des e-mails promo",
+   "de": "Keine Werbung, aber mit der Anmeldung stimmst du Werbe-E-Mails zu"
+  }
+ },
+ "signal": {
+  "give": {
+   "en": "Your phone number, plus tokens, keys and 'other material' on their servers",
+   "fr": "Ton numéro de téléphone, plus des jetons, des clés et « d'autres éléments » sur leurs serveurs",
+   "de": "Deine Telefonnummer, dazu Tokens, Schlüssel und „anderes Material“ auf ihren Servern"
+  },
+  "to": {
+   "en": "Unnamed 'Third-Party Providers', for example to text your sign-up code",
+   "fr": "Des « prestataires tiers » jamais nommés, par exemple pour t'envoyer ton code d'inscription",
+   "de": "Ungenannte „Drittanbieter“, etwa für den SMS-Code bei der Anmeldung"
+  },
+  "long": {
+   "en": "No periods given; support data kept only while your case needs it",
+   "fr": "Aucune durée ; les données du support gardées le temps de traiter ton cas",
+   "de": "Keine Fristen; Support-Daten nur, solange dein Fall es erfordert"
+  },
+  "ai": {
+   "en": "They can't read your messages or calls, so they can't train on them",
+   "fr": "Ils ne peuvent pas lire tes messages ni tes appels, donc pas s'entraîner dessus",
+   "de": "Sie können deine Nachrichten und Anrufe nicht lesen, also nicht damit trainieren"
+  },
+  "no": {
+   "en": "Nothing to refuse: they don't sell or monetise your data",
+   "fr": "Rien à refuser : ils ne vendent ni ne monétisent tes données",
+   "de": "Nichts abzulehnen: Sie verkaufen deine Daten nicht und machen kein Geld damit"
+  }
+ },
+ "tinder": {
+  "give": {
+   "en": "Your sex life and who you're into, your face, where you are, and what they guess about you",
+   "fr": "Ta vie sexuelle et qui te plaît, ton visage, ta position, et ce qu'ils devinent de toi",
+   "de": "Dein Sexleben und auf wen du stehst, dein Gesicht, dein Standort und was sie über dich vermuten"
+  },
+  "to": {
+   "en": "Meta, advertising partners, and the rest of Match Group",
+   "fr": "Meta, des partenaires publicitaires et le reste de Match Group",
+   "de": "Meta, Werbepartner und der Rest von Match Group"
+  },
+  "long": {
+   "en": "3 months after you delete your account, 1 year if you're banned",
+   "fr": "3 mois après la suppression de ton compte, 1 an si tu es banni·e",
+   "de": "3 Monate nach Löschung deines Kontos, 1 Jahr nach einer Sperre"
+  },
+  "ai": {
+   "en": "Used for machine learning. Whether your chats are: not said",
+   "fr": "Utilisées pour l'apprentissage automatique. Et tes conversations ? Pas précisé",
+   "de": "Für maschinelles Lernen genutzt. Ob auch deine Chats: nicht gesagt"
+  },
+  "no": {
+   "en": "Ads tailored to you are on by default. You have to object",
+   "fr": "La pub ciblée est activée d'office. À toi de t'y opposer",
+   "de": "Personalisierte Werbung ist standardmäßig an. Du musst widersprechen"
+  }
+ },
+ "x": {
+  "give": {
+   "en": "Your biometrics, your DMs, where you are, and your device down to installed apps",
+   "fr": "Tes données biométriques, tes messages privés, ta position, ton appareil jusqu'aux applis installées",
+   "de": "Biometrische Daten, deine DMs, dein Standort und dein Gerät bis zu installierten Apps"
+  },
+  "to": {
+   "en": "Advertisers, none of them named",
+   "fr": "Des annonceurs, dont aucun n'est nommé",
+   "de": "Werbekunden, keiner davon namentlich genannt"
+  },
+  "long": {
+   "en": "Cookies and what they collect: up to 13 months",
+   "fr": "Les cookies et ce qu'ils collectent : jusqu'à 13 mois",
+   "de": "Cookies und was sie erfassen: bis zu 13 Monate"
+  },
+  "ai": {
+   "en": "Your data trains their AI, with no opt-out for X's own models",
+   "fr": "Tes données entraînent leur IA, sans option de refus pour les modèles de X",
+   "de": "Deine Daten trainieren ihre KI, ohne Opt-out für X' eigene Modelle"
+  },
+  "no": {
+   "en": "You can tune ad targeting in settings, but the ads stay",
+   "fr": "Tu peux régler le ciblage pub dans les paramètres, mais la pub reste",
+   "de": "Das Werbe-Targeting kannst du in den Einstellungen anpassen, die Werbung bleibt"
+  }
+ },
+ "apple": {
+  "give": {
+   "en": "Your health data, where you are, your browsing and search history, and more",
+   "fr": "Tes données de santé, où tu es, tes historiques de navigation et de recherche, et plus",
+   "de": "Deine Gesundheitsdaten, dein Standort, dein Browser- und Suchverlauf und mehr"
+  },
+  "to": {
+   "en": "Unnamed Apple companies, 'service providers', 'partners', developers and publishers",
+   "fr": "Des sociétés Apple, « prestataires », « partenaires », développeurs et éditeurs, sans noms",
+   "de": "Ungenannte Apple-Firmen, „Dienstleister“, „Partner“, Entwickler und Verlage"
+  },
+  "long": {
+   "en": "As long as Apple says it needs it",
+   "fr": "Aussi longtemps qu'Apple l'estime nécessaire",
+   "de": "So lange, wie Apple es für nötig hält"
+  },
+  "ai": {
+   "en": "Not for its foundational AI models; opting out of the rest takes a form",
+   "fr": "Pas pour ses modèles d'IA de base ; pour refuser le reste, il faut un formulaire",
+   "de": "Nicht für die KI-Basismodelle; für den Rest brauchst du ein Formular zum Widerspruch"
+  },
+  "no": {
+   "en": "Improving and analysing their offerings counts as 'necessary', so you can't refuse it",
+   "fr": "Améliorer et analyser leurs services compte comme « nécessaire » : impossible de refuser",
+   "de": "Verbesserung und Analyse ihrer Angebote gelten als „notwendig“, ablehnen geht nicht"
+  }
+ },
+ "deepseek": {
+  "give": {
+   "en": "What you type in, your birth date, email or phone, password, and more",
+   "fr": "Ce que tu écris, ta date de naissance, ton e-mail ou téléphone, ton mot de passe, etc.",
+   "de": "Was du eingibst, dein Geburtsdatum, E-Mail oder Telefon, Passwort und mehr"
+  },
+  "to": {
+   "en": "Unnamed 'analytics service providers', and your data is stored in China",
+   "fr": "Des « prestataires d'analyse » sans nom, et tes données sont stockées en Chine",
+   "de": "Ungenannte „Analysedienstleister“, und deine Daten werden in China gespeichert"
+  },
+  "long": {
+   "en": "As long as you have an account, what you type included",
+   "fr": "Tant que tu as un compte, ce que tu écris compris",
+   "de": "Solange du ein Konto hast, auch deine Eingaben"
+  },
+  "ai": {
+   "en": "Used to train their models; opting out is a right you have to claim",
+   "fr": "Sert à entraîner leurs modèles ; pour refuser, tu dois faire valoir ton droit",
+   "de": "Trainiert ihre Modelle; widersprechen musst du selbst aktiv einfordern"
+  },
+  "no": {
+   "en": "Improving the platform runs on their 'legitimate interests', not on your yes",
+   "fr": "L'amélioration de la plateforme repose sur leur « intérêt légitime », pas sur ton accord",
+   "de": "Plattform-Verbesserung läuft über ihr „berechtigtes Interesse“, nicht über deine Einwilligung"
+  }
+ },
+ "grindr": {
+  "give": {
+   "en": "Your sex life, health, ethnicity, face and location, plus email, birth date and more",
+   "fr": "Ta vie sexuelle, ta santé, ton origine, ton visage, où tu es, ton e-mail, etc.",
+   "de": "Dein Sexleben, Gesundheit, Herkunft, Gesicht und Standort, dazu E-Mail, Geburtsdatum und mehr"
+  },
+  "to": {
+   "en": "Unnamed advertising and marketing partners",
+   "fr": "Des partenaires publicitaires et marketing sans nom",
+   "de": "Ungenannte Werbe- und Marketingpartner"
+  },
+  "long": {
+   "en": "Generally deleted within 28 days after you delete your profile",
+   "fr": "En général effacées sous 28 jours après la suppression de ton profil",
+   "de": "In der Regel binnen 28 Tagen nach Löschung deines Profils gelöscht"
+  },
+  "ai": {
+   "en": "Your sensitive data and messages train AI, and opting out may not stop it",
+   "fr": "Tes données sensibles et messages entraînent l'IA, et refuser peut ne rien changer",
+   "de": "Sensible Daten und Nachrichten trainieren KI, und ein Opt-out stoppt das evtl. nicht"
+  },
+  "no": {
+   "en": "Free users get ads via third-party cookies; what refusing costs isn't said",
+   "fr": "Version gratuite : pubs via cookies tiers ; ce que coûte un refus, mystère",
+   "de": "Gratis-Nutzer bekommen Werbung per Drittanbieter-Cookies; was Ablehnen kostet, steht nirgends"
+  }
+ },
+ "meta": {
+  "give": {
+   "en": "Your sexual orientation, health, beliefs, face, location, all your activity, and more",
+   "fr": "Ton orientation sexuelle, ta santé, tes convictions, ton visage, où tu es, toute ton activité…",
+   "de": "Deine sexuelle Orientierung, Gesundheit, Überzeugungen, Gesicht, Standort, all deine Aktivität und mehr"
+  },
+  "to": {
+   "en": "Unnamed marketing vendors, 'integrated partners' and other Meta companies",
+   "fr": "Des prestataires marketing sans nom, des « partenaires intégrés » et les autres sociétés Meta",
+   "de": "Ungenannte Marketing-Dienstleister, „integrierte Partner“ und andere Meta-Firmen"
+  },
+  "long": {
+   "en": "Profile and photos for the life of your account; searches up to 6 months",
+   "fr": "Profil et photos tant que ton compte existe ; recherches jusqu'à 6 mois",
+   "de": "Profil und Fotos, solange dein Konto besteht; Suchen bis zu 6 Monate"
+  },
+  "ai": {
+   "en": "Your AI chats and public posts train AI; you can object, Meta decides",
+   "fr": "Tes échanges avec l'IA et posts publics l'entraînent ; tu peux t'opposer, Meta tranche",
+   "de": "Deine KI-Chats und öffentlichen Posts trainieren KI; du kannst widersprechen, Meta entscheidet"
+  },
+  "no": {
+   "en": "You can switch off personalised ads; feed profiling and analytics stay on",
+   "fr": "Tu peux couper les pubs ciblées ; le profilage du fil et les analyses restent",
+   "de": "Personalisierte Werbung kannst du abschalten; Feed-Profiling und Analysen bleiben an"
+  }
+ },
+ "netflix": {
+  "give": {
+   "en": "Your name, phone, address, gender, birth date and 'other identifiers'",
+   "fr": "Ton nom, téléphone, adresse, genre, date de naissance et « autres identifiants »",
+   "de": "Name, Telefon, Adresse, Geschlecht, Geburtsdatum und „andere Kennungen“"
+  },
+  "to": {
+   "en": "Unnamed 'Advertising Companies' get 'certain personal information'",
+   "fr": "Des « sociétés publicitaires » sans nom reçoivent « certaines données personnelles »",
+   "de": "Ungenannte „Werbefirmen“ bekommen „bestimmte personenbezogene Daten“"
+  },
+  "long": {
+   "en": "As long as Netflix says it needs it",
+   "fr": "Aussi longtemps que Netflix l'estime nécessaire",
+   "de": "So lange, wie Netflix es für nötig hält"
+  },
+  "ai": {
+   "en": "The policy doesn't say whether your data trains AI",
+   "fr": "La politique ne dit pas si tes données entraînent une IA",
+   "de": "Die Datenschutzerklärung sagt nicht, ob deine Daten KI trainieren"
+  },
+  "no": {
+   "en": "You can refuse behavioural ads, but the ads plan comes with ad processing",
+   "fr": "Tu peux refuser les pubs ciblées, mais l'abonnement avec pub inclut leur traitement",
+   "de": "Verhaltensbasierte Werbung kannst du ablehnen, aber das Werbe-Abo schließt sie ein"
+  }
+ },
+ "paypal": {
+  "give": {
+   "en": "Disability, biometrics and location, plus name, address, phone, email, IP, device and more",
+   "fr": "Handicap, biométrie et localisation, plus nom, adresse, téléphone, e-mail, IP, appareil…",
+   "de": "Behinderung, Biometrie und Standort, dazu Name, Adresse, Telefon, E-Mail, IP, Gerät und mehr"
+  },
+  "to": {
+   "en": "Google and Visa, plus providers and partners on a separate list",
+   "fr": "Google et Visa, plus des prestataires et partenaires sur une liste à part",
+   "de": "Google und Visa, dazu Dienstleister und Partner auf einer separaten Liste"
+  },
+  "long": {
+   "en": "Your whole time as a customer plus 10 years; biometrics up to 3 years after",
+   "fr": "Toute la relation client plus 10 ans ; biométrie jusqu'à 3 ans après clôture",
+   "de": "Die ganze Kundenbeziehung plus 10 Jahre; Biometrie bis 3 Jahre nach Kontoschließung"
+  },
+  "ai": {
+   "en": "May train their AI; objecting means contacting them, there's no setting",
+   "fr": "Peut entraîner leur IA ; pour t'y opposer, il faut les contacter, pas de réglage",
+   "de": "Kann ihre KI trainieren; widersprechen nur per Kontaktaufnahme, keine Einstellung"
+  },
+  "no": {
+   "en": "Take it or leave it: keeping an account means agreeing to third-party sharing",
+   "fr": "C'est à prendre ou à laisser : garder ton compte, c'est accepter le partage à des tiers",
+   "de": "Ganz oder gar nicht: Wer ein Konto hat, stimmt der Weitergabe an Dritte zu"
+  }
+ },
+ "replika": {
+  "give": {
+   "en": "Your chats and sex life, biometrics, location, and the buttons you click",
+   "fr": "Tes conversations et ta vie sexuelle, ta biométrie, où tu es, et chaque bouton cliqué",
+   "de": "Deine Chats und dein Sexleben, Biometrie, Standort und jeder Button, den du klickst"
+  },
+  "to": {
+   "en": "Meta, Google, AppsFlyer, Amplitude and Incode, plus unnamed AI and hosting providers",
+   "fr": "Meta, Google, AppsFlyer, Amplitude et Incode, plus des prestataires IA et hébergement sans nom",
+   "de": "Meta, Google, AppsFlyer, Amplitude und Incode, dazu ungenannte KI- und Hosting-Anbieter"
+  },
+  "long": {
+   "en": "Chats for 24 months; photos, videos and voice messages for 12",
+   "fr": "Conversations 24 mois ; photos, vidéos et messages vocaux 12 mois",
+   "de": "Chats 24 Monate; Fotos, Videos und Sprachnachrichten 12 Monate"
+  },
+  "ai": {
+   "en": "Bits of your chats train their AI, sensitive ones too, with no opt-out",
+   "fr": "Des bouts de tes conversations entraînent leur IA, même sensibles, sans possibilité de refus",
+   "de": "Teile deiner Chats trainieren ihre KI, auch sensible, ohne Opt-out"
+  },
+  "no": {
+   "en": "Refuse ad tracking and nothing is shared; the app works the same",
+   "fr": "Refuse le suivi publicitaire : rien n'est partagé et l'appli marche pareil",
+   "de": "Lehnst du Werbe-Tracking ab, wird nichts geteilt; die App funktioniert gleich"
+  }
+ },
+ "strava": {
+  "give": {
+   "en": "Your health data and where you move, plus name, email, phone, birth date, gender",
+   "fr": "Tes données de santé et tes déplacements, plus nom, e-mail, téléphone, date de naissance, genre",
+   "de": "Gesundheitsdaten und wo du dich bewegst, dazu Name, E-Mail, Telefon, Geburtsdatum, Geschlecht"
+  },
+  "to": {
+   "en": "Google Analytics, unnamed third parties, and partners licensed deidentified data",
+   "fr": "Google Analytics, des tiers sans nom, et des partenaires qui achètent des données anonymisées",
+   "de": "Google Analytics, ungenannte Dritte und Partner, die anonymisierte Daten lizenzieren"
+  },
+  "long": {
+   "en": "Until you delete your account, then up to 45 days",
+   "fr": "Jusqu'à la suppression de ton compte, puis jusqu'à 45 jours",
+   "de": "Bis du dein Konto löschst, dann noch bis zu 45 Tage"
+  },
+  "ai": {
+   "en": "Your data trains their AI and ML models; the text shows no way out",
+   "fr": "Tes données entraînent leurs modèles d'IA ; le texte n'indique aucun moyen de refuser",
+   "de": "Deine Daten trainieren ihre KI-Modelle; der Text nennt keinen Ausweg"
+  },
+  "no": {
+   "en": "You can opt out of ad sharing; analytics, research and AI stay on",
+   "fr": "Tu peux refuser le partage publicitaire ; analyses, recherche et IA restent actives",
+   "de": "Werbe-Weitergabe kannst du ablehnen; Analysen, Forschung und KI bleiben an"
+  }
+ },
+ "uber": {
+  "give": {
+   "en": "Your face scan, location, prescriptions and allergies, listed item by item",
+   "fr": "Ton visage scanné, où tu es, tes ordonnances et allergies, listés point par point",
+   "de": "Gesichtsscan, Standort, Rezepte und Allergien, Punkt für Punkt aufgelistet"
+  },
+  "to": {
+   "en": "Criteo, Google, Rokt, The Trade Desk, TripleLift, plus unnamed AI and cloud providers",
+   "fr": "Criteo, Google, Rokt, The Trade Desk, TripleLift, plus des prestataires IA et cloud sans nom",
+   "de": "Criteo, Google, Rokt, The Trade Desk, TripleLift, dazu ungenannte KI- und Cloud-Anbieter"
+  },
+  "long": {
+   "en": "Your government ID for 1 year",
+   "fr": "Ta pièce d'identité pendant 1 an",
+   "de": "Dein Ausweis 1 Jahr lang"
+  },
+  "ai": {
+   "en": "Trains machine learning models; no switch, only an objection request",
+   "fr": "Entraîne des modèles d'IA ; pas de bouton, juste une demande d'opposition",
+   "de": "Trainiert ML-Modelle; kein Schalter, nur ein Widerspruch per Anfrage"
+  },
+  "no": {
+   "en": "Third-party ads need your yes; trip-based ads and R&D don't",
+   "fr": "Les pubs de tiers demandent ton accord ; celles basées sur tes trajets et la R&D, non",
+   "de": "Drittanbieter-Werbung braucht deine Einwilligung; fahrtbasierte Werbung und F&E nicht"
+  }
+ },
+ "xiaomi": {
+  "give": {
+   "en": "Your location, name, birth date, nationality, photo, job, and more",
+   "fr": "Ta position, ton nom, ta date de naissance, ta nationalité, ta photo, ton métier, et plus encore",
+   "de": "Dein Standort, Name, Geburtsdatum, Staatsangehörigkeit, Foto, Beruf und mehr"
+  },
+  "to": {
+   "en": "Unnamed advertising networks, ad platforms and measurement providers",
+   "fr": "Des régies, plateformes publicitaires et outils de mesure sans nom",
+   "de": "Ungenannte Werbenetzwerke, Werbeplattformen und Messdienstleister"
+  },
+  "long": {
+   "en": "As long as Xiaomi says it needs it, or the law requires",
+   "fr": "Aussi longtemps que Xiaomi l'estime nécessaire, ou que la loi l'exige",
+   "de": "So lange, wie Xiaomi es für nötig hält oder das Gesetz es verlangt"
+  },
+  "ai": {
+   "en": "Only with your yes in the EEA, and after de-identification",
+   "fr": "Seulement avec ton accord dans l'EEE, et après désidentification",
+   "de": "Nur mit deiner Einwilligung im EWR, und nach Pseudonymisierung"
+  },
+  "no": {
+   "en": "Withdraw your consent and you may not be able to use the app",
+   "fr": "Retire ton consentement et tu risques de ne plus pouvoir utiliser l'appli",
+   "de": "Ziehst du deine Einwilligung zurück, kannst du die App evtl. nicht mehr nutzen"
+  }
+ },
+ "booking": {
+  "give": {
+   "en": "A selfie and ID copy if asked, your location, address, payment details, birth date",
+   "fr": "Selfie et pièce d'identité sur demande, ta position, ton adresse, ton paiement, ta date de naissance",
+   "de": "Selfie und Ausweiskopie auf Anfrage, dein Standort, Adresse, Zahlungsdaten, Geburtsdatum"
+  },
+  "to": {
+   "en": "Google and other ad partners; your name, contact and payment details get shared",
+   "fr": "Google et d'autres partenaires publicitaires ; ton nom, tes coordonnées et ton paiement sont partagés",
+   "de": "Google und weitere Werbepartner; dein Name, Kontakt- und Zahlungsdaten werden weitergegeben"
+  },
+  "long": {
+   "en": "As long as they deem necessary; only call recordings have a limit (30 days)",
+   "fr": "Aussi longtemps qu'ils le jugent nécessaire ; seuls les enregistrements d'appels ont une limite (30 jours)",
+   "de": "So lange sie es für nötig halten; nur Anrufaufzeichnungen haben eine Frist (30 Tage)"
+  },
+  "ai": {
+   "en": "Your data can train their AI. Saying no means sending a formal objection",
+   "fr": "Tes données peuvent entraîner leur IA. Pour refuser, il faut faire une opposition en bonne et due forme",
+   "de": "Deine Daten können ihre KI trainieren. Ablehnen geht nur per förmlichem Widerspruch"
+  },
+  "no": {
+   "en": "Marketing, personalisation and AI training are on by default. You have to object",
+   "fr": "Marketing, personnalisation et entraînement de l'IA sont activés d'office. À toi de t'y opposer",
+   "de": "Marketing, Personalisierung und KI-Training laufen standardmäßig. Du musst widersprechen"
+  }
+ },
+ "feeld": {
+  "give": {
+   "en": "Your sex life, health, face, exact location, ethnicity or beliefs, your messages, and more",
+   "fr": "Ta vie sexuelle, ta santé, ton visage, ta position exacte, tes origines ou convictions, tes messages, et plus",
+   "de": "Dein Sexleben, Gesundheit, Gesicht, genauer Standort, Herkunft oder Weltanschauung, deine Nachrichten und mehr"
+  },
+  "to": {
+   "en": "Twilio, Yoti, Amplitude, and unnamed advertising companies",
+   "fr": "Twilio, Yoti, Amplitude et des sociétés publicitaires non nommées",
+   "de": "Twilio, Yoti, Amplitude und nicht genannte Werbefirmen"
+  },
+  "long": {
+   "en": "Typically 3 months after you close your account",
+   "fr": "En général, 3 mois après la fermeture de ton compte",
+   "de": "In der Regel 3 Monate nach Schließung deines Kontos"
+  },
+  "ai": {
+   "en": "Your profile, sensitive bits included, can train their AI. No way to say no",
+   "fr": "Ton profil, données sensibles comprises, peut entraîner leur IA. Aucun moyen de refuser",
+   "de": "Dein Profil, sensible Angaben inklusive, kann ihre KI trainieren. Ablehnen ist nicht vorgesehen"
+  },
+  "no": {
+   "en": "Targeted ads are on by default; to refuse, use industry opt-out sites",
+   "fr": "Les pubs ciblées sont activées d'office ; pour refuser, passe par les sites de désinscription du secteur",
+   "de": "Zielgerichtete Werbung ist standardmäßig an; ablehnen nur über Opt-out-Seiten der Werbebranche"
+  }
+ },
+ "headspace": {
+  "give": {
+   "en": "Your health and wellness, sex life, ethnicity or beliefs, what they infer, and more",
+   "fr": "Ta santé et ton bien-être, ta vie sexuelle, tes origines ou convictions, leurs déductions, et plus",
+   "de": "Deine Gesundheit und dein Wohlbefinden, Sexleben, Herkunft oder Weltanschauung, ihre Schlüsse über dich und mehr"
+  },
+  "to": {
+   "en": "Your Benefit Sponsor if you have one, plus unnamed ad platforms and service providers",
+   "fr": "Ton « Benefit Sponsor » si tu en as un, plus des plateformes pub et prestataires non nommés",
+   "de": "Dein „Benefit Sponsor“, falls vorhanden, plus nicht genannte Werbeplattformen und Dienstleister"
+  },
+  "long": {
+   "en": "As long as they need it, or as long as the law allows",
+   "fr": "Tant qu'ils en ont besoin, ou aussi longtemps que la loi le permet",
+   "de": "Solange sie sie brauchen oder solange das Gesetz es erlaubt"
+  },
+  "ai": {
+   "en": "Your data powers their machine learning. No way to say no",
+   "fr": "Tes données alimentent leur apprentissage automatique. Aucun moyen de refuser",
+   "de": "Deine Daten speisen ihr maschinelles Lernen. Ablehnen ist nicht vorgesehen"
+  },
+  "no": {
+   "en": "Ads tailored to you on other apps; the policy doesn't say how to refuse",
+   "fr": "Des pubs taillées pour toi sur d'autres applis ; la politique ne dit pas comment refuser",
+   "de": "Auf dich zugeschnittene Werbung in anderen Apps; wie du ablehnst, steht nicht drin"
+  }
+ },
+ "microsoft": {
+  "give": {
+   "en": "Health records if you use Copilot Health, face or voice, location, contact details, and more",
+   "fr": "Ton dossier médical si tu utilises Copilot Health, ton visage ou ta voix, ta position, tes coordonnées, et plus",
+   "de": "Gesundheitsdaten, falls du Copilot Health nutzt, Gesicht oder Stimme, Standort, Kontaktdaten und mehr"
+  },
+  "to": {
+   "en": "Meta (Facebook), Media.net, Outbrain, Taboola, Yahoo, and more ad companies",
+   "fr": "Meta (Facebook), Media.net, Outbrain, Taboola, Yahoo et d'autres sociétés publicitaires",
+   "de": "Meta (Facebook), Media.net, Outbrain, Taboola, Yahoo und weitere Werbefirmen"
+  },
+  "long": {
+   "en": "As long as necessary; precise location gets a 'shortened' period, never stated",
+   "fr": "Aussi longtemps que nécessaire ; ta position précise, pour une durée « raccourcie » jamais chiffrée",
+   "de": "So lange wie nötig; dein genauer Standort „verkürzt“, aber ohne konkrete Frist"
+  },
+  "ai": {
+   "en": "Your data can train their AI, LLMs included. No general way to say no",
+   "fr": "Tes données peuvent entraîner leur IA, LLM compris. Aucun moyen général de refuser",
+   "de": "Deine Daten können ihre KI trainieren, LLMs inklusive. Ein allgemeines Opt-out gibt es nicht"
+  },
+  "no": {
+   "en": "Skip optional data and lose personalisation; ad and AI uses come bundled anyway",
+   "fr": "Tu peux refuser les données facultatives et perdre la personnalisation ; pub et IA restent dans le lot",
+   "de": "Optionale Daten kannst du verweigern, dann fehlt Personalisierung; Werbung und KI bleiben gebündelt"
+  }
+ },
+ "onlyfans": {
+  "give": {
+   "en": "Your face and ID for age checks, your subscriptions, content and messages, and more",
+   "fr": "Ton visage et ta pièce d'identité pour vérifier ton âge, tes abonnements, contenus et messages, et plus",
+   "de": "Dein Gesicht und Ausweis zur Altersprüfung, deine Abos, Inhalte und Nachrichten und mehr"
+  },
+  "to": {
+   "en": "Unnamed providers for payments, moderation, background, age and ID checks",
+   "fr": "Des prestataires non nommés pour le paiement, la modération, les vérifications d'antécédents, d'âge et d'identité",
+   "de": "Nicht genannte Dienstleister für Zahlung, Moderation, Hintergrund-, Alters- und Identitätsprüfung"
+  },
+  "long": {
+   "en": "For the life of your account; tax records up to 7 years",
+   "fr": "Tant que ton compte existe ; jusqu'à 7 ans pour les données fiscales",
+   "de": "Solange dein Konto besteht; Steuerdaten bis zu 7 Jahre"
+  },
+  "ai": {
+   "en": "The policy doesn't say whether your data trains AI",
+   "fr": "La politique ne dit pas si tes données entraînent une IA",
+   "de": "Ob deine Daten KI trainieren, sagt die Richtlinie nicht"
+  },
+  "no": {
+   "en": "No cross-site tracking or data sales to refuse; extra cookies wait for your yes",
+   "fr": "Pas de pistage entre sites ni de vente de données à refuser ; les cookies en plus attendent ton accord",
+   "de": "Kein seitenübergreifendes Tracking, kein Datenverkauf; zusätzliche Cookies nur mit deiner Einwilligung"
+  }
+ },
+ "pornhub": {
+  "give": {
+   "en": "Your sex life and orientation, your face, pages you visit and searches, and their guesses",
+   "fr": "Ta vie sexuelle et ton orientation, ton visage, les pages vues et tes recherches, et leurs déductions",
+   "de": "Dein Sexleben und deine Orientierung, dein Gesicht, besuchte Seiten, Suchen und ihre Schlüsse"
+  },
+  "to": {
+   "en": "Service providers on a linked list, without saying what each one gets",
+   "fr": "Les prestataires d'une liste en lien, sans dire ce que chacun reçoit",
+   "de": "Dienstleister auf einer verlinkten Liste, ohne Angabe, was jeder bekommt"
+  },
+  "long": {
+   "en": "While your account is active, or as long as they deem necessary",
+   "fr": "Tant que ton compte est actif, ou aussi longtemps qu'ils le jugent nécessaire",
+   "de": "Solange dein Konto aktiv ist oder solange sie es für nötig halten"
+  },
+  "ai": {
+   "en": "The policy doesn't say whether your data trains AI",
+   "fr": "La politique ne dit pas si tes données entraînent une IA",
+   "de": "Ob deine Daten KI trainieren, sagt die Richtlinie nicht"
+  },
+  "no": {
+   "en": "Tailored ads need your yes, but saying no may cost you access",
+   "fr": "Les pubs ciblées demandent ton accord, mais refuser peut te coûter l'accès",
+   "de": "Personalisierte Werbung braucht deine Einwilligung, doch Ablehnen kann dich den Zugang kosten"
+  }
+ },
+ "samsung": {
+  "give": {
+   "en": "Your health data, location, what you search, device details, and more",
+   "fr": "Tes données de santé, ta position, tes recherches, les infos de ton appareil, et plus",
+   "de": "Deine Gesundheitsdaten, dein Standort, deine Suchen, Gerätedaten und mehr"
+  },
+  "to": {
+   "en": "Google, Adobe and Meta (Facebook), plus unnamed analytics and ad providers",
+   "fr": "Google, Adobe et Meta (Facebook), plus des prestataires d'analyse et de pub non nommés",
+   "de": "Google, Adobe und Meta (Facebook) sowie nicht genannte Analyse- und Werbedienste"
+  },
+  "long": {
+   "en": "No longer than necessary, they say; only ad cookies get a date (13 months)",
+   "fr": "Pas plus que nécessaire, disent-ils ; seuls les cookies pub ont une date (13 mois)",
+   "de": "Nicht länger als nötig, heißt es; nur Werbe-Cookies haben eine Frist (13 Monate)"
+  },
+  "ai": {
+   "en": "The policy doesn't say whether your data trains AI",
+   "fr": "La politique ne dit pas si tes données entraînent une IA",
+   "de": "Ob deine Daten KI trainieren, sagt die Richtlinie nicht"
+  },
+  "no": {
+   "en": "Tailored ads need your yes; whether the app works without the other extras: not said",
+   "fr": "Les pubs ciblées demandent ton accord ; pour les autres extras, rien ne dit que l'appli marche sans",
+   "de": "Personalisierte Werbung nur mit Einwilligung; ob die App ohne die anderen Extras läuft, steht nicht drin"
+  }
+ },
+ "supercell": {
+  "give": {
+   "en": "Your IP address, device and advertising IDs, and more; children can play too",
+   "fr": "Ton adresse IP, les identifiants de ton appareil et publicitaires, et plus ; les enfants aussi peuvent jouer",
+   "de": "Deine IP-Adresse, Geräte- und Werbe-IDs und mehr; auch Kinder dürfen spielen"
+  },
+  "to": {
+   "en": "Google (Analytics, Ads), Meta (Facebook Pixel), and a linked list of partners",
+   "fr": "Google (Analytics, Ads), Meta (Facebook Pixel) et une liste de partenaires en lien",
+   "de": "Google (Analytics, Ads), Meta (Facebook Pixel) und eine verlinkte Partnerliste"
+  },
+  "long": {
+   "en": "While your account is active, then as long as their business interests need",
+   "fr": "Tant que ton compte est actif, puis selon leurs intérêts commerciaux",
+   "de": "Solange dein Konto aktiv ist, danach je nach ihren Geschäftsinteressen"
+  },
+  "ai": {
+   "en": "The policy doesn't say whether your data trains AI",
+   "fr": "La politique ne dit pas si tes données entraînent une IA",
+   "de": "Ob deine Daten KI trainieren, sagt die Richtlinie nicht"
+  },
+  "no": {
+   "en": "Ad tracking is on by default; you can opt out, but playing without it: not said",
+   "fr": "Le pistage publicitaire est activé d'office ; tu peux t'en désinscrire, mais rien ne dit que le jeu marche sans",
+   "de": "Werbe-Tracking ist standardmäßig an; Opt-out möglich, ob das Spiel ohne läuft, steht nicht drin"
+  }
+ },
+ "whatsapp": {
+  "give": {
+   "en": "Your precise location if you share it, contacts, device details like battery level, and more",
+   "fr": "Ta position précise si tu la partages, tes contacts, des infos d'appareil comme la batterie, et plus",
+   "de": "Dein genauer Standort, wenn du ihn teilst, Kontakte, Gerätedaten wie Akkustand und mehr"
+  },
+  "to": {
+   "en": "Meta companies as service providers, and unnamed providers such as a location service",
+   "fr": "Les sociétés Meta comme prestataires, et des prestataires non nommés, dont un service de localisation",
+   "de": "Meta-Unternehmen als Dienstleister und nicht genannte Anbieter, etwa ein Standortdienst"
+  },
+  "long": {
+   "en": "Cookie data is kept for 90 days",
+   "fr": "Les données de cookies sont gardées 90 jours",
+   "de": "Cookie-Daten werden 90 Tage gespeichert"
+  },
+  "ai": {
+   "en": "Your chats are end-to-end encrypted. Meta AI chats aren't, and no opt-out is offered",
+   "fr": "Tes discussions sont chiffrées de bout en bout. Pas tes échanges avec Meta AI, et aucun refus prévu",
+   "de": "Deine Chats sind Ende-zu-Ende-verschlüsselt. Deine Meta-AI-Chats nicht, und ein Opt-out fehlt"
+  },
+  "no": {
+   "en": "Extras run on 'legitimate interest', theirs or others'; you'd have to object",
+   "fr": "Les extras reposent sur leur « intérêt légitime », ou celui d'autres ; à toi de t'y opposer",
+   "de": "Extras laufen über ihr „berechtigtes Interesse“ oder das Dritter; du müsstest widersprechen"
+  }
+ }
+}
