@@ -44,7 +44,7 @@ const en = {
     wouldbe: v => `Would be ${v.g} on points alone. A red line (below) pulls it down.`,
     youSigned: "By tapping “I agree”, you signed up for this",
     l: { give: "You give", to: "To", long: "For how long", ai: "AI training", no: "Can you say no and still use it?" },
-    see: "see the quote", seeWhy: "the sentence it rests on",
+    see: "see the quote", seeWhy: "the sentence it rests on", seeN: v => `the ${v.n} sentences it rests on`,
     give: { 0: "Unclear: just “information you provide”", 1: "A list, but open-ended (“such as…”)", 2: "A closed, item-by-item list" },
     to: { 0: "Unnamed “partners” and “service providers”", 1: "Types of companies, or only a few names", 2: "Named companies, and what each one gets" },
     long: { 0: "“As long as necessary”, i.e. as long as they like", 1: "A real period, or a clear trigger" },

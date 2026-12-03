@@ -165,7 +165,10 @@ function quoteBlock(c, lang) {
   if (!c) return `<p class="q-none">${t("rc.noquote")}</p>`;
   if (c.q === "silent") return `<p class="q-none">${t("rc.silent")}</p>`;
   if (!c.ok) return `<p class="q-none">${t("rc.unverified")}</p>`;
-  const cx = c.cx;
+  // footnote marks copied from the policy ("[57]") mean nothing here: hide them (display only)
+  const fn = x => String(x || "").replace(/\s?\[\d{1,3}\]/g, "");
+  const cx = c.cx && { lead: fn(c.cx.lead), pre: fn(c.cx.pre), post: fn(c.cx.post) };
+  c = { ...c, q: fn(c.q) };
   if (!cx) return `<blockquote lang="${esc(lang || "en")}">“${esc(c.q)}”</blockquote>`;
   // the whole sentence from the policy, with the part the grade rests on highlighted
   return `<blockquote lang="${esc(lang || "en")}">${cx.lead ? `<span class="q-lead">${esc(cx.lead)}</span>` : ""}“${esc(cx.pre)}<mark>${esc(c.q)}</mark>${esc(cx.post)}”</blockquote>`;
@@ -281,7 +284,7 @@ V.p = pid => {
       <dt>${t("rc.l." + l.id)}</dt>
       <dd>${p.plain?.[l.id] ? `<p class="plainline">${esc(p.plain[l.id][S.lang] || p.plain[l.id].en)}</p><p class="verdict small"><span>${l.text}</span></p>` : `<p class="verdict"><span>${l.text}</span></p>`}
         ${tags.length ? `<p class="tagnote">${t("rc.tagnote." + l.id)}</p><div class="tags">${tags.map(x => `<span class="${x.soft ? "soft" : ""}">${esc(x.label)}</span>`).join("")}</div>` : ""}
-        ${qs.length ? qs.map(v => quoteBlock(v, lang)).join("") : `<p class="q-none">${t("rc.silent")}</p>`}
+        ${qs.length ? `<details class="qtoggle"><summary>${qs.length > 1 ? t("rc.seeN", { n: qs.length }) : t("rc.seeWhy")}</summary>${qs.map(v => quoteBlock(v, lang)).join("")}</details>` : `<p class="q-none">${t("rc.silent")}</p>`}
       </dd>
     </div>`;
   }).join("")}
@@ -1197,6 +1200,8 @@ document.addEventListener("click", e => {
   const a = e.target.closest?.("[data-to-list]"); if (!a) return;
   e.preventDefault(); $("#mylist-h")?.scrollIntoView({ behavior: "smooth", block: "start" });
 });
+// printing a receipt: open the quotes so they're on paper
+window.addEventListener("beforeprint", () => $$("details.qtoggle").forEach(d => d.open = true));
 window.addEventListener("hashchange", render);
 
 (async () => {
